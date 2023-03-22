@@ -2,7 +2,7 @@
 #!/bin/bash
 
 # Script: Ops 301 Class 02 Ops Challenge Solution
-# Author: Connie Uribe Chavez
+# Author: hyon kil
 # Date of lates revision: 14 Mar 2023
 # Purpose: Appends the current date and time to the filename
 
